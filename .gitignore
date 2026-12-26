@@ -1,0 +1,3 @@
+__pycache__/
+*.seqkit.fai
+.DS_Store

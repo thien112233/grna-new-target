@@ -1,0 +1,9 @@
+name: grna
+channels:
+  - conda-forge
+dependencies:
+  - pytest
+  - biopython
+  - python=3.12
+  - seqkit
+prefix: /opt/homebrew/Caskroom/miniforge/base/envs/grna
